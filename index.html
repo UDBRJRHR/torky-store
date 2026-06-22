@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TORKY STORE</title>
+
+<style>
+body{
+background:#111;
+font-family:Arial,sans-serif;
+color:white;
+padding:20px;
+}
+
+.container{
+max-width:500px;
+margin:auto;
+background:#1e1e1e;
+padding:20px;
+border-radius:15px;
+}
+
+h1{
+text-align:center;
+color:#ff9900;
+}
+
+input,select{
+width:100%;
+padding:12px;
+margin-top:10px;
+border:none;
+border-radius:8px;
+}
+
+button{
+width:100%;
+padding:15px;
+margin-top:15px;
+background:#ff9900;
+border:none;
+border-radius:8px;
+font-size:18px;
+font-weight:bold;
+cursor:pointer;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>💎 TORKY STORE 💎</h1>
+
+<input type="text" id="name" placeholder="الاسم">
+
+<input type="text" id="phone" placeholder="رقم الهاتف">
+
+<input type="text" id="ffid" placeholder="Free Fire ID">
+
+<select id="product">
+
+<option>50 Diamonds - 25 EGP</option>
+
+<option>100 Diamonds - 50 EGP</option>
+
+<option>210 Diamonds - 100 EGP</option>
+
+<option>310 Diamonds - 150 EGP</option>
+
+<option>520 Diamonds - 250 EGP</option>
+
+<option>1060 Diamonds - 500 EGP</option>
+
+<option>2200 Diamonds - 1000 EGP</option>
+
+<option>Weekly Membership</option>
+
+<option>Monthly Membership</option>
+
+</select>
+
+<button onclick="sendOrder()">
+إرسال الطلب
+</button>
+
+</div>
+
+<script>
+
+function sendOrder(){
+
+let name=document.getElementById("name").value;
+let phone=document.getElementById("phone").value;
+let ffid=document.getElementById("ffid").value;
+let product=document.getElementById("product").value;
+
+let message=
+"طلب جديد%0A%0A"+
+"الاسم: "+name+"%0A"+
+"رقم الهاتف: "+phone+"%0A"+
+"Free Fire ID: "+ffid+"%0A"+
+"المنتج: "+product;
+
+window.open(
+"https://wa.me/201030099263?text="+message,
+"_blank"
+);
+
+}
+
+</script>
+
+</body>
+  </html>
